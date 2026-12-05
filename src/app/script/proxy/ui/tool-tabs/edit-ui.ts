@@ -18,6 +18,7 @@ import { showError, showModal } from '../modals/base/show-modal';
 import { asyncThrow } from '../../../bb/base/base';
 
 const copyImg = getIconUrl('copy');
+const pasteImg = getIconUrl('paste');
 export type TEditUiParams = {
     pxRootEl: HTMLElement;
     pxColorSlider: KlColorSlider;
@@ -343,10 +344,13 @@ This has been reported to Google.
                 tagName: 'button',
                 className: 'px-button grid-button grid-button--filter',
                 content: [
-                    BB.el({
+                    createImage({
+                        alt: 'icon',
+                        src: pasteImg,
+                        width: 18,
+                        height: 20,
                         css: {
-                            height: 20,
-                            float: 'left',
+                            marginRight: 3,
                         },
                     }),
                     LANG('file-paste'),

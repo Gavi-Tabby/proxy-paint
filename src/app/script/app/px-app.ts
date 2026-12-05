@@ -88,6 +88,7 @@ const tabSettingsImg = getIconUrl('tab-settings');
 const tabInfoImg = getIconUrl('tab-info');
 const tabLayersImg = getIconUrl('tab-layers');
 const tabEditImg = getIconUrl('tab-edit');
+const tabFileImg = getIconUrl('tab-file');
 importFilters();
 
 /**
@@ -2130,7 +2131,7 @@ export class KlApp {
                 },
                 {
                     id: 'file',
-                    label: LANG('tab-file'),
+                    image: tabFileImg,
                     isVisible: !!fileUi,
                     onOpen: () => {
                         if (!fileUi) {
