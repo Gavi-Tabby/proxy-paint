@@ -136,9 +136,9 @@ export class KlColorSlider {
         };
         this.primaryColorHsv = BB.ColorConverter.toHSV(p.startValue); // BB.HSV
         this.secondaryColorRgb = {
-            r: 68,
-            g: 136,
-            b: 100,
+            r: 58,
+            g: 235,
+            b: 126,
         };
         this.secondaryColorHsv = BB.ColorConverter._RGBtoHSV(this.secondaryColorRgb); // BB.HSV
 

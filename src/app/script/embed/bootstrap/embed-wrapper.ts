@@ -52,7 +52,7 @@ export class EmbedWrapper {
                 ['justifyContent', 'center'],
                 ['flexDirection', 'column'],
 
-                ['background', THEME.isDark() ? 'rgb(33, 33, 33)' : 'rgb(158,158,158)'],
+                ['background', THEME.isDark() ? 'rgb(00, 22, 33)' : 'rgb(158,158,158)'],
 
                 ['fontFamily', 'system-ui, sans-serif'],
                 ['fontSize', '30px'],
