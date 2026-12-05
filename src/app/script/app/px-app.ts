@@ -715,7 +715,7 @@ export class KlApp {
                             pxCanvas: this.pxCanvas,
                             layerIndex: currentLayerIndex,
                             primaryColor: this.pxColorSlider.getColor(),
-                            secondaryColor: this.pxColorSlider.getSecondaryRGB(),
+                            Color: this.pxColorSlider.getSecondaryRGB(),
 
                             text: {
                                 ...textToolSettings,
