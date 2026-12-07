@@ -1306,6 +1306,33 @@ export class KlApp {
                 onHelp: () => {
                     showIframeModal(this.helpPath, !!this.embed);
                 },
+                onReset: async () => {
+                    const reset = await new Promise<boolean>(
+                        (resolve, reject) => {
+                            showModal({
+                                type: 'warning',
+                                message: 'You are about to reset the canvas, continue?',
+                                buttons: [
+                                    'Ok',
+                                    'Cancel',
+                                ],
+                                callback: async (result) => {
+                                    if (result === 'Cancel') {
+                                        resolve(false);
+                                        return;
+                                    }
+                                    resolve(true);
+                                    this.pxCanvas.reset({
+                                        width: 1024,
+                                        height: 1024,
+                                        color: undefined,
+                                    });
+                                    this.saveReminder?.reset();
+                                },
+                            });
+                        },
+                    );
+                },
             });
         }
         this.toolspaceTopRow.getElement().style.marginBottom = '10px';

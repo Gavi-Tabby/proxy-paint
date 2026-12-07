@@ -52,6 +52,10 @@ export class InfoUi {
                  in the select tool.`,
                 BB.el({ tagName: 'br' }),
                 BB.el({ className: 'grid-hr', css: { margin: '10px 0' } }),
+                `This tab will eventually be replaced with
+                 the "defaults" tab.`,
+                BB.el({ tagName: 'br' }),
+                BB.el({ className: 'grid-hr', css: { margin: '10px 0' } }),
                 createImage({
                     alt: 'icon',
                     height: 20,

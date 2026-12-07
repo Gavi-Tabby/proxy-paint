@@ -38,6 +38,7 @@ export class ToolspaceTopRow {
         onSave: () => void;
         onShare: () => void;
         onHelp: () => void;
+        onReset: () => void;
     }) {
         this.rootEl = BB.el({
             className: 'px-toolspace-row',
@@ -135,9 +136,7 @@ export class ToolspaceTopRow {
         });
 
         const shareButton = createButton({
-            onClick: () => {
-                document.location.href="/";
-            },
+            onClick: p.onReset,
                 title: "reset",
                 image: shareImg,
                 contain: true,
