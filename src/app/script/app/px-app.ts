@@ -1306,12 +1306,12 @@ export class KlApp {
                 onHelp: () => {
                     showIframeModal(this.helpPath, !!this.embed);
                 },
-                onReset: async () => {
+                onReset: async () => { //onresetFunc
                     const reset = await new Promise<boolean>(
                         (resolve, reject) => {
                             showModal({
                                 type: 'warning',
-                                message: 'You are about to reset the canvas, continue?',
+                                message: `You are about to reset the canvas, continue?<br><span style="color: #fcc;">Due to a bug, you <strong>will</strong> have to set your layer to '${LANG("layers-layer")} 1'</span>`,
                                 buttons: [
                                     'Ok',
                                     'Cancel',
@@ -1328,6 +1328,7 @@ export class KlApp {
                                         color: undefined,
                                     });
                                     this.saveReminder?.reset();
+                                    setCurrentLayer(0);
                                 },
                             });
                         },

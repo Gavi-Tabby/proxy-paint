@@ -6,9 +6,9 @@
     <style>
         :root {
             --active-highlight-color: #6bffba;
-            --body-bg-color: #ddd;
+            --body-bg-color: #222;
             --proxy-color: #1e9c61;
-            --line-color: #e1e1e1;
+            --line-color: #272727;
         }
 
         body, html {
@@ -19,9 +19,9 @@
         }
 
         body {
-            background: #fff;
+            background: #000;
             margin: 20px;
-            color: #000;
+            color: #fff;
             font-family: Arial, sans-serif;
             font-size: 17px;
             line-height: 22px;
@@ -38,12 +38,12 @@
         }
 
         a:visited {
-            color: #536184;
+            color: #538471;
             text-decoration: underline;
         }
 
         a:hover, a:not([href]):hover {
-            color: #000;
+            color: #fff;
             text-decoration: underline;
         }
 
@@ -63,11 +63,11 @@
 
         /* --- help ---*/
         .key {
-            background: #eee;
+            background: #111;
             padding: 0 4px;
             border-radius: 3px;
-            box-shadow: 1px 1px #ccc;
-            color: rgb(55, 55, 55);
+            box-shadow: 1px 1px #333;
+            color: rgb(215, 215, 215);
             min-width: 13px;
             display: inline-block;
             text-align: center;
@@ -109,7 +109,7 @@
         }
 
         .help-ul > li {
-            border-bottom: 1px solid #e0e0e0;
+            border-bottom: 1px solid #242424;
             /*width: 500px;*/
             padding-right: 10px;
             padding-top: 5px;
@@ -117,7 +117,7 @@
         }
 
         .help-ul > li:nth-child(even) {
-            background: #f9f9f9;
+            background: #0A0A0A;
         }
 
         .help-header {
@@ -183,11 +183,11 @@
             }
 
             a:link, a:not([href]), a:visited {
-                color: #64acff;
+                color: #64ffb9;
             }
 
             a:link:hover, a:not([href]):hover, a:visited:hover {
-                color: #b2e8ff;
+                color: #b2fff3;
             }
 
             .help-ul > li:nth-child(even) {
@@ -221,7 +221,7 @@
         <div>
             <h3 class="mt0">Video Tutorial</h3>
             <a href="https://www.youtube.com/watch?v=1Xdh3X9bVE0" target="_blank" rel="noopener noreferrer">▶️ Kleki - Introduction Tutorial (2022)</a><br>
-            <b>This tutorial is for Kleki, but most of it also applies to Proxy.</b><br>
+            <b>This tutorial is for Kleki, but most of it also applies to Klecks.</b><br>(Klecks is the original source code)<br><br    >
             This video gives you an overview and teaches you how to use the most important features, including: paint bucket, layers, shortcuts, text tool, and more.<br>
         </div>
     </div>
@@ -437,15 +437,6 @@
     </div>
     <div class="help-block">
         <div>
-            <h3 class="mt0">Pressure Sensitivity</h3>
-            If you use a stylus (Wacom tablet, Apple Pencil, ...) and your browser supports it, then Proxy offers pressure
-            sensitivity.
-            You can toggle it next to the brush sliders.
-            That way your pen pressure can affect brush size and opacity.
-        </div>
-    </div>
-    <div class="help-block">
-        <div>
             <h3 class="mt0">Stabilizer</h3>
             Stabilization makes it easier to control your lines by lagging behind and averaging your drawing motion.
             This is mostly used to create clean final lineart. It can also help making drawing easier in general when you
@@ -459,10 +450,25 @@
     <div class="help-block" id="about">
         <div>
             <h3 class="mt0">About</h3>
-
-            Proxy (<a href="https://proxy.org" target="_blank" rel="noopener noreferrer">Proxy.org</a>, <a href="https://pxeki.com/home" target="_blank" rel="noopener noreferrer">Kleki.com</a>)<br>
+            I'm 
+            <strong style="color: var(--active-highlight-color)">GavvTabb</strong>, on the internet 
+            I often call myself
+            <a href='https://en.wikipedia.org/wiki/Proxima_Centauri'>Proxima</a>; the name of the nearest start to
+            the solar system. This creation,
+            Proxy, was made as a pass-time 
+            during school. The intention behind it
+            was to make some aspects of it more
+            personalized to my liking,
+            such as the only brush being the pixel one,
+            or the top-left and bottom-right locations
+            in the select tool.
+            <br>
+            <br>
+            <hr>
+            <br>
+            Klecks (<a href="https://klecks.org" target="_blank" rel="noopener noreferrer">Klecks.org</a>, <a href="https://kleki.com/home" target="_blank" rel="noopener noreferrer">Kleki.com</a>)<br>
             An open-source painting tool for the browser.<br>
-            Copyright (c) <a href="https://bitbof.com" target="_blank" rel="noopener noreferrer">bitbof</a><br>
+            Copyright (c) <a href="https://bitbof.com" target="_blank" rel="noopener noreferrer">bitbof</a>, <a href="https://github.com/Gavi-Tabby/" target="_blank" rel="noopener noreferrer">GavvTabb</a><br>
             <br>
             Additional Credits: <a href="https://evanw.github.com/glfx.js" target="_blank" rel="noopener noreferrer">glfx.js</a> for filters, <a href="http://mrdoob.com/projects/harmony/" target="_blank" rel="noopener noreferrer">Harmony</a> inspired the Sketchy-Brush, <a href="https://github.com/eligrey/FileSaver.js" target="_blank" rel="noopener noreferrer">FileSaver.js</a> for saving files, <a href="https://github.com/Agamnentzar/ag-psd" target="_blank" rel="noopener noreferrer">ag-psd</a> for PSD import/export.
         </div>
