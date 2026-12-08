@@ -46,7 +46,7 @@ export class LayerPreview {
     private readonly largeCanvasCtx: CanvasRenderingContext2D;
 
     private updateClippingIconColor(): void {
-        this.clippingIconEl.style.color = THEME.isDark() ? '#ccc' : 'var(--px-color)';
+        this.clippingIconEl.style.color = THEME.isDark() ? '#c4e8ff' : 'var(--px-color)';
     }
 
     private getLayer(): TKlCanvasLayer {

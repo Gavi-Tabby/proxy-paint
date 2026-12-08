@@ -7,7 +7,7 @@
     min-width: 0;
     max-width: 100%;
     padding: 3px 23px 3px 5px;
-    border: 1px solid #888;
+    border: 1px solid #288;
     border-radius: 3px;
     background: #fff;
     color: #000;
@@ -72,7 +72,7 @@
     overflow: auto;
     overscroll-behavior: contain;
     touch-action: pan-y;
-    border: 1px solid #888;
+    border: 1px solid #288;
     border-radius: 4px;
     padding: 3px;
     background: #fff;
@@ -124,12 +124,12 @@
 }
 
 .active {
-    background: #dce9fa;
+    background: #dcf4fa;
     background: color-mix(in srgb, var(--active-highlight-color) 20%, transparent);
 }
 
 .separator {
-    border-top: 1px solid #8886;
+    border-top: 1px solid #2886;
     margin: 3px 6px;
 }
 
@@ -144,9 +144,9 @@
 :global(:root.px-theme-dark) {
     .root,
     .list {
-        background: #333;
-        color: #eee;
-        border-color: #777;
+        background: #133;
+        color: #4ee;
+        border-color: #277;
     }
 
     .list {
@@ -164,7 +164,7 @@
     }
 
     .active {
-        background: #465a74;
+        background: #176e71;
         background: color-mix(in srgb, var(--active-highlight-color) 20%, transparent);
     }
 }

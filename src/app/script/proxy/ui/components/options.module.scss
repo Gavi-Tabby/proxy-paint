@@ -62,7 +62,7 @@
 :global(:root.px-theme-dark) {
     .option {
         background: var(--ui-bg-dark);
-        color: #ccc;
+        color: #c4e8ff;
         box-shadow: inset 0 0 0 1px #006060;
 
         &:not([aria-checked='true']) {

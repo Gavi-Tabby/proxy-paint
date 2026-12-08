@@ -78,7 +78,7 @@ async function upload(
         textAlign: 'center',
         transition: 'opacity 0.3s ease-in-out',
         opacity: 0,
-        color: '#ccc',
+        color: '#c4e8ff',
     });
     setTimeout(function () {
         label.style.opacity = '1';

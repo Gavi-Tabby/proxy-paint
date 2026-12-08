@@ -7,7 +7,7 @@
     --px-checkerboard-background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 2'><path d='M0,0h2v2H0z' fill='%23242f3a'/><path d='M0,0h1v1H0zM1,1h1v1H1z' fill='%23191f25'/></svg>")
         0 0 / 8px;
 
-    color: #ccc;
+    color: #c4e8ff;
     background: rgb(15, 19, 22);
 
     .px-toolspace {
@@ -149,7 +149,7 @@
     }
 
     .px-button-link {
-        color: #ccc !important;
+        color: #c4e8ff !important;
         &:hover {
             color: #eee !important;
         }
@@ -159,7 +159,7 @@
     }
 
     .px-button {
-        color: #ccc;
+        color: #c4e8ff;
         background-color: #004242;
         background-image: none;
         box-shadow: none;
@@ -215,7 +215,7 @@
     input,
     textarea {
         background: #003333;
-        color: #ccc;
+        color: #c4e8ff;
         border-color: #208089;
     }
 
@@ -250,7 +250,7 @@
 
     .px-box-toggle {
         background: var(--ui-bg-dark);
-        color: #ccc;
+        color: #c4e8ff;
         box-shadow: inset 0 0 0 1px #006060;
 
         &:not(.px-box-toggle--active) {
